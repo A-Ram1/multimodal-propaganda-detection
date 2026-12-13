@@ -1,0 +1,4 @@
+Modality,Accuracy,Macro_F1,Weighted_F1,QWK
+Visual Only (512-d),0.4579,0.3181,0.4278,0.3144
+Text Only (512-d),0.4474,0.314,0.4232,0.2619
+Multimodal Fusion (1025-d),0.4526,0.3111,0.4211,0.2598

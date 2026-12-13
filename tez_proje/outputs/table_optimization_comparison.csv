@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1,Weighted_F1,QWK
+Baseline Raw (1025-d) Nominal XGBoost,0.4526,0.3111,0.4211,0.2598
+PCA (102-d) + Nominal XGBoost,0.4421,0.3724,0.4317,0.2904
+PCA (102-d) + Ordinal XGBoost (Proposed),0.4316,0.3768,0.4368,0.3028
